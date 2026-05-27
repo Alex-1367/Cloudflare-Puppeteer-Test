@@ -1,0 +1,1 @@
+echo "4db5a0fb398563864f83b5b7d373ffad" | npx wrangler secret put API_SECRET_KEY
